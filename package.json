@@ -1,7 +1,6 @@
 {
   "name": "rb-webhook",
   "version": "1.0.0",
-  "description": "RB Webhook Server",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
